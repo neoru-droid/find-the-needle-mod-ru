@@ -1,5 +1,7 @@
 # Find The Needle - «Пульт ангара», таблица .CT и сохранение (v1.0)
 
+**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/find-the-needle/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/352a2330-0c2f-471b-aaa6-1936fe0dc091)**
+
 «Пульт ангара» (3D-сканер всех 24 игл сквозь стог, телепорт и раскопка воронки у ближайшей иглы, все 178 технологий, полёт и 3 пресета), русская таблица Cheat Engine на 5 базовых строк и стартовое сохранение для **Find The Needle** (`EA V18.6`, сборка `26825799`, Windows и Steam Deck / Linux).
 
 ## Скачать
