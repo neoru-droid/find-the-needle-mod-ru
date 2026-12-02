@@ -1,3 +1,37 @@
+<!-- NEORU_EN_START -->
+[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/find-the-needle/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/352a2330-0c2f-471b-aaa6-1936fe0dc091)
+
+# Find The Needle - Mod Menu & Cheat Engine Table (.CT)
+
+Hangar Console mod menu (3D needle scanner, teleport, crater dig, all 178 tech, flight, 3 presets), 5-entry .CT table, and starter save.
+
+Interface: RU (EN update planned)
+
+## Features
+
+- Hangar Console: 3D scanner for all 24 needles through hay with distance, teleport, crater dig, cash, all 178 tech, 5 tools, parts, infinite stamina, jetpack, and flight
+- 3 presets (Comfort, Max, Reset), saved config, gamepad support (L3 + R3), Windows, and Steam Deck / Linux
+- FindTheNeedle_RU_v1.0.CT table (5 core entries) and starter save ($250,000 debt-free, 5 tools, 42 tech / 66 levels)
+
+## Install
+
+1. Download the latest archive from Releases or Boosty and extract the full folder.
+2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+
+VirusTotal: [1/67](https://www.virustotal.com/gui/file/2748508c8c734817b2c3373024729f4d0ba0a3a5f56154144a65301ee8bbaf70) (`FindTheNeedle-Trainer-RU-v1.0.zip`)
+
+## Links
+
+- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/find-the-needle/)
+- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/352a2330-0c2f-471b-aaa6-1936fe0dc091)
+- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
+- [All games catalog](https://neoru-droid.github.io/en/)
+<!-- NEORU_EN_END -->
+
+---
+
+<a id="ru"></a>
+
 # Find The Needle - «Пульт ангара», таблица .CT и сохранение (v1.0)
 
 **[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/find-the-needle/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/352a2330-0c2f-471b-aaa6-1936fe0dc091)**
