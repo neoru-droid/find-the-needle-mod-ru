@@ -16,14 +16,14 @@ Interface: RU (EN update planned)
 ## Install
 
 1. Download the latest archive from Releases or Boosty and extract the full folder.
-2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+2. On Windows extract and use `override.cfg` (0 `.exe`); on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
-VirusTotal: [1/67](https://www.virustotal.com/gui/file/2748508c8c734817b2c3373024729f4d0ba0a3a5f56154144a65301ee8bbaf70) (`FindTheNeedle-Trainer-RU-v1.0.zip`)
+VirusTotal: [0/65](https://www.virustotal.com/gui/file/e01cda416c0c715c053a312423b574f7227e6fc7a00cbd72e694a0be4f85ef14) (`FindTheNeedle-ModMenu-RU-v1.1.zip`)
 
 ## Links
 
 - [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/find-the-needle/)
-- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/352a2330-0c2f-471b-aaa6-1936fe0dc091)
+- [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/352a2330-0c2f-471b-aaa6-1936fe0dc091)
 - [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
@@ -47,7 +47,7 @@ VirusTotal: [1/67](https://www.virustotal.com/gui/file/2748508c8c734817b2c337302
 
 ## Установка
 
-1. **Windows:** закройте игру, распакуйте `FindTheNeedle-Trainer-RU-v1.0.zip` и запустите `FindTheNeedle-Trainer-Setup.exe` -> **«Установить мод-меню»**.
+1. **Windows:** закройте игру, распакуйте `FindTheNeedle-Trainer-RU-v1.0.zip` и запустите `override.cfg (0 .exe)` -> **«Установить мод-меню»**.
 2. **Steam Deck / Linux:** выполните в папке архива `sh install-steamdeck.sh`.
 3. В игре открывайте «Пульт ангара» клавишей `F1` или `L3 + R3` на геймпаде.
 4. **Удаление:** запустите установщик снова и нажмите **«Удалить мод-меню»** (или `sh install-steamdeck.sh --uninstall`).
