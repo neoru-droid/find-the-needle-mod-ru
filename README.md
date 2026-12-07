@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/find-the-needle/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/352a2330-0c2f-471b-aaa6-1936fe0dc091)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/find-the-needle/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/352a2330-0c2f-471b-aaa6-1936fe0dc091)
 
 # Find The Needle - Mod Menu & Cheat Engine Table (.CT)
 
@@ -30,7 +30,7 @@ VirusTotal: [0/65](https://www.virustotal.com/gui/file/e01cda416c0c715c053a31242
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # Find The Needle - «Пульт ангара», таблица .CT и сохранение (v1.0)
 
@@ -39,7 +39,7 @@ VirusTotal: [0/65](https://www.virustotal.com/gui/file/e01cda416c0c715c053a31242
 «Пульт ангара» (3D-сканер всех 24 игл сквозь стог, телепорт и раскопка воронки у ближайшей иглы, все 178 технологий, полёт и 3 пресета), русская таблица Cheat Engine на 5 базовых строк и стартовое сохранение для **Find The Needle** (`EA V18.6`, сборка `26825799`, Windows и Steam Deck / Linux).
 
 ## Скачать
-- **[Внутриигровой «Пульт ангара» на Boosty](https://boosty.to/cd_tixo/posts/352a2330-0c2f-471b-aaa6-1936fe0dc091)** (ранний доступ 7 дней: подписка `120 ₽/мес` на все релизы или разовый пост `150 ₽`, откроется всем **5 декабря 2026**)
+- **[Внутриигровой «Пульт ангара» на GitHub Releases](https://github.com/neoru-droid/find-the-needle-mod-ru/releases)** · **[Boosty](https://boosty.to/cd_tixo/posts/352a2330-0c2f-471b-aaa6-1936fe0dc091)**
 - **[Таблица .CT и стартовое сохранение на GitHub Releases](https://github.com/neoru-droid/find-the-needle-mod-ru/releases)**
 - **[Страница игры в каталоге](https://neoru-droid.github.io/games/find-the-needle/)**
 
@@ -101,7 +101,7 @@ VirusTotal: [0/65](https://www.virustotal.com/gui/file/e01cda416c0c715c053a31242
 
 Заметили баг после патча игры - пишите в [Issues](https://github.com/neoru-droid/find-the-needle-mod-ru/issues).
 
-Предложить свою игру в очередь (`350 ₽`) или заказать разбор вне очереди (`750 ₽`) можно на [Boosty](https://boosty.to/cd_tixo) (подписка `120 ₽/мес` на все релизы или разовый пост `150 ₽`).
+Все сборки открыты. Поддержать разработку и предложить одиночную игру можно добровольно на [Boosty](https://boosty.to/cd_tixo).
 
 Все проекты автора: [каталог на сайте](https://neoru-droid.github.io/) · [каталог на Boosty](https://boosty.to/cd_tixo/posts/2a55d7e9-0f53-4d93-9f66-280981158dec) · [Telegram (@neoru_droid)](https://t.me/neoru_droid)
 
