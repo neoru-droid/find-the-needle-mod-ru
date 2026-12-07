@@ -1,9 +1,13 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/find-the-needle/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/352a2330-0c2f-471b-aaa6-1936fe0dc091)
+[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.github.io/games/find-the-needle/)
 
 # Find The Needle - Mod Menu & Cheat Engine Table (.CT)
 
 Hangar Console mod menu (3D needle scanner, teleport, crater dig, all 178 tech, flight, 3 presets), 5-entry .CT table, and starter save.
+
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/games/find-the-needle/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/find-the-needle-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/352a2330-0c2f-471b-aaa6-1936fe0dc091)
 
 Interface: RU (EN update planned)
 
@@ -15,16 +19,15 @@ Interface: RU (EN update planned)
 
 ## Install
 
-1. Download the latest archive from Releases or Boosty and extract the full folder.
-2. On Windows extract and use `override.cfg` (0 `.exe`); on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+1. Download the latest archive from the Showcase page (or the GitHub Releases mirror) and extract the full folder.
+2. On Windows extract and use `override.cfg`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
 VirusTotal: [0/65](https://www.virustotal.com/gui/file/e01cda416c0c715c053a312423b574f7227e6fc7a00cbd72e694a0be4f85ef14) (`FindTheNeedle-ModMenu-RU-v1.1.zip`)
 
 ## Links
 
-- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/find-the-needle/)
+- [Showcase (demo & screenshots)](https://neoru-droid.github.io/games/find-the-needle/)
 - [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/352a2330-0c2f-471b-aaa6-1936fe0dc091)
-- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
 
@@ -34,20 +37,23 @@ VirusTotal: [0/65](https://www.virustotal.com/gui/file/e01cda416c0c715c053a31242
 
 # Find The Needle - «Пульт ангара», таблица .CT и сохранение (v1.0)
 
-**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/find-the-needle/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/352a2330-0c2f-471b-aaa6-1936fe0dc091)**
-
 «Пульт ангара» (3D-сканер всех 24 игл сквозь стог, телепорт и раскопка воронки у ближайшей иглы, все 178 технологий, полёт и 3 пресета), русская таблица Cheat Engine на 5 базовых строк и стартовое сохранение для **Find The Needle** (`EA V18.6`, сборка `26825799`, Windows и Steam Deck / Linux).
 
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/find-the-needle/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/find-the-needle-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/352a2330-0c2f-471b-aaa6-1936fe0dc091) · [Telegram @neoru_droid](https://t.me/neoru_droid)
+
 ## Скачать
-- **[Внутриигровой «Пульт ангара» на GitHub Releases](https://github.com/neoru-droid/find-the-needle-mod-ru/releases)** · **[Boosty](https://boosty.to/cd_tixo/posts/352a2330-0c2f-471b-aaa6-1936fe0dc091)**
-- **[Таблица .CT и стартовое сохранение на GitHub Releases](https://github.com/neoru-droid/find-the-needle-mod-ru/releases)**
-- **[Страница игры в каталоге](https://neoru-droid.github.io/games/find-the-needle/)**
+
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/find-the-needle/)**
+- Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/find-the-needle-mod-ru/releases/latest)
+- Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/352a2330-0c2f-471b-aaa6-1936fe0dc091) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ![Find The Needle - Пульт ангара](docs/screenshots/cover_wide.png)
 
 ## Установка
 
-1. **Windows:** закройте игру, распакуйте `FindTheNeedle-Trainer-RU-v1.0.zip` и запустите `override.cfg (0 .exe)` -> **«Установить мод-меню»**.
+1. **Windows:** закройте игру, распакуйте `FindTheNeedle-Trainer-RU-v1.0.zip` и запустите `override.cfg` -> **«Установить мод-меню»**.
 2. **Steam Deck / Linux:** выполните в папке архива `sh install-steamdeck.sh`.
 3. В игре открывайте «Пульт ангара» клавишей `F1` или `L3 + R3` на геймпаде.
 4. **Удаление:** запустите установщик снова и нажмите **«Удалить мод-меню»** (или `sh install-steamdeck.sh --uninstall`).
